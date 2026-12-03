@@ -1,12 +1,16 @@
-# pird
+# School Access Control
 
-An app that helps private schools in the Kurdistan Region of Iraq talk with parents.
+This project decides who can see and change what in a school app, and proves that information never leaks between schools or users.
 
-Today many schools use WhatsApp or Telegram groups. Those get messy, important messages get lost, and teachers' private phone numbers are visible to everyone.
+## The rules
+- A parent only sees their own children.
+- A teacher only sees their own classes.
+- A teacher only sees their own students.
+- The school office sees everything in its own school.
+- A school never sees another school's data.
+- Only teachers create homework, and only for their own classes.
+- Only the school office adds or removes students and teachers.
+- Messages are only seen by the parent and that teacher.
 
-This app gives each school one clear place for:
-
-- School news and events
-- Homework for each class
-- Private messages between parents and their child's teachers
-- Push notifications, so nothing is missed
+## Tools
+TypeScript, Node.js and PostgreSQL.
